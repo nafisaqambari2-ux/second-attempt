@@ -1,0 +1,15 @@
+@import "tailwindcss";
+
+@layer utilities{
+    .lg-img-responsive{
+        @apply h-140 w-96
+    }
+}
+@layer components{
+    .bookBox{
+        @apply p-4 w-full grid grid-cols-1 gap-3.5;
+    } 
+    div.bookBox >h1{
+        @apply text-3xl text-center
+    }
+}
