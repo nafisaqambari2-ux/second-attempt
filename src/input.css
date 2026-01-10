@@ -13,3 +13,6 @@
         @apply text-3xl text-center
     }
 }
+@theme{
+    --color-formcolor: rgba(255,255,255,0.5)
+}

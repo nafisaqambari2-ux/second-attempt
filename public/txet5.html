@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="fa"dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+      <link rel="stylesheet" href="../src/output.css">
+    <script src="txet.js" defer></script>
+</head>
+<body>
+  <nav class="fixed top-1 w-full left-0 bg-linear-90 from-blue-200 via-blue-400 to-blue-600 text-gray-400 py-4 px-5 flex justify-between items-center">
+        <h1 class="text-3xl font-bold">
+          غذا های افغانی
+        </h1>
+        <button class="py-2 px-5 bg-white text-gray-500" id="addBtn">
+          اضافه کردن
+        </button>
+    </nav> 
+ 
+    <div dir="container" class="w-full h-screen hidden justify-center items-center">
+    <div class="w-9/12 mx-auto ">
+      <h1 class="text-center py-3 text-white bg-blue-500">
+           فورم اضافه کردن غذا های افغانی
+      </h1>
+      <form class="flex flex-col gap-2 border p-5 rounded-t-0 rounded-b-md">
+    <input 
+    class="border w-full py-2.5 focus:border-0 focus:ring-2 rounded-md focus:ring-indigo-500/20 focus:outline-none"
+     type="text" 
+     id="input"
+     placeholder="مینو غذا">
+
+    <select 
+    class="py-2.5 w-full border px-2 rounded-md focus:border-0  focus:border-blue-500 focus:right-2 focus:ring-indigo-500/20 focus:outline-none" name=""
+     id="order">
+        <option
+        class="checked:bg-blue-500 checked:text-gray-200 " value="important">عالي</option>
+        <option 
+        class="checked:bg-blue-500 checked:text-gray-200 "value="mediocre">خوشمزه</option>
+        <option 
+        class="checked:bg-blue-500 checked:text-gray-200 "value="optional">خوشتم</option>
+    </select>
+    <button id="addTodo" class="py-2 text-stone-300 px-5 bg-blue-500 hover:shadow-[0px 0px 15px] shadow-blue-600">
+      ذخیره کردن
+    </button>
+      </form>
+    </div>
+    </div>
+    <div id="error"></div>
+</body>
+</html>
