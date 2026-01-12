@@ -367,26 +367,26 @@
 //  })
 
 
-// const btn = document.getElementById("btn");
-// const palindrome = prompt("what is your choice?(Rock,paper, scissors)");
-// let randoNumber = Math.random() * 100;
-// computerChoice = "";
-// if(randoNumber<33.33){
-//     computerChoice ="ROCK"
-// }
-// else if(randoNumber<66.66){
-//     computerChoice ="Scissors"
-// }
-// else{
-//     computerChoice = "paper";
-// }
-// determineWinner(playChoice,computerChoice );
-// function determineWinner(pChoice,cComputer){
-//     if((cComputer=== "Scissors" && pChoice=== "Paper")|| (cComputer==="Rock" && pChoice ==="Scissors")
-//     ||(cComputer==="Paper" && pChoice ==="Rock")){
-//           console.log("computer Won");
-//     }
-//     else{
-//         console.log("You Won");
-//     }
-// }
+const btn = document.getElementById("btn");
+const palindrome = prompt("what is your choice?(Rock,paper, scissors)");
+let randoNumber = Math.random() * 100;
+computerChoice = "";
+if(randoNumber<33.33){
+    computerChoice ="ROCK"
+}
+else if(randoNumber<66.66){
+    computerChoice ="Scissors"
+}
+else{
+    computerChoice = "paper";
+}
+determineWinner(playChoice,computerChoice );
+function determineWinner(pChoice,cComputer){
+    if((cComputer=== "Scissors" && pChoice=== "Paper")|| (cComputer==="Rock" && pChoice ==="Scissors")
+    ||(cComputer==="Paper" && pChoice ==="Rock")){
+          console.log("computer Won");
+    }
+    else{
+        console.log("You Won");
+    }
+}

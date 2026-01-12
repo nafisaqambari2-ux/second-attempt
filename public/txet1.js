@@ -1,7 +1,7 @@
 const verticalNav = document.getElementById("vnav");
 const horizotalnav= document.getElementById("hnav");
-const times = document.getElementById("times")
 const bars = document.getElementById("bars");
+const times = document.getElementById("times")
 bars.addEventListener("click",()=>{
        verticalNav.classList.remove("hidden");
        horizotalnav.classList.remove("w-full");

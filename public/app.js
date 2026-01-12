@@ -18,27 +18,40 @@
  bookList.push(bookInfo);
  form.classList.remove("flex");
         form.classList.add("hidden");
-        bookContainer.innerHTML="";
-
+   
+  bookContainer.innerHTML="";
    Bookean.forEach(book=>{ 
-   renderBook(book);
-
-
+  //  renderBook(book);
     const div =document.createElement("div");
-  div.classList.add(
-    "w-11/12", "mx-auto","my-4","grid","p-4",
-    "border", "rounded-lg", "bg-white", "grid-cols-2",
-  );
+  // div.classList.add(
+    div.classList.add("border")
+    div.classList.add("border-2")
+    div.classList.add("90%")
+    div.classList.add("mt-10")
+    div.classList.add("shadow-2xl")
+    div.classList.add("shadow-pink-200")
+    div.classList.add("350px")
+    div.classList.add("p-4")
+    div.classList.add("overflow-y-hidden")
+    div.classList.add("grid")
+    div.classList.add("rounded-md")
+    div.classList.add("grid-clos-2")
+    div.classList.add("gap-3")
+  
   const h1 =document.createElement("h1");
   h1.textContent =book.name;
-  h1.classList.add("txet-3xl", "txet-center", "font-bold")
+  h1.classList.add("txet-base")
+  h1.classList.add("txet-justify")
+  h1.classList.add("mx-20")
 
   const p = document.createElement("p")
   p.textContent = book.desc;
-  p.classList.add("txet-base", "txet-justify");
+  p.classList.add("txet-base");
+  p.classList.add("txet-justify");
+  p.classList.add("mx-20");
    
   const textContent = document.createElement("div");
-  textContent.append(h1,p);
+  textContent.append();
 
   const image = document. createElement("img");
   image.src = book.image;
